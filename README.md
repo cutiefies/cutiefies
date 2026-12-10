@@ -9,6 +9,8 @@ fandoms : mcyt hannibal danganronpa aregect disventurecamp southpark pjsk mouthw
 omori creepypasta yttd dhmis rdr2 doawk deltarune undertale spiderverse harrypotter
 
 also i'm will graham , adam stanheight , ena shinonome and stan marsh irl
+
+i kinda did put all the stickers i could find lol
               
 ![](https://64.media.tumblr.com/2b1ce13c42fb400fbfa1d7bdb4840504/f003ef0b836ae4d5-f9/s100x200/c18f3bd768c583102ca051fad77c418139b71153.gifv)
 ![](https://64.media.tumblr.com/c4e71da4f94ceef8d45a6d9275b8a263/f003ef0b836ae4d5-c5/s100x200/ff419e81243dfddffd6a3021e17162db420bccd6.gifv)
