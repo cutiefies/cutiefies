@@ -10,8 +10,6 @@ omori creepypasta yttd dhmis rdr2 doawk deltarune undertale spiderverse harrypot
 
 respectfully dni : twixxel supporters (if u send him d3ath thr3ats too) , tpoh tcoaal bluearchive fans
 
-also i'm will graham , adam stanheight , ena shinonome and stan marsh irl
-
 i kinda did put all the stickers i could find lol
               
 ![](https://64.media.tumblr.com/2b1ce13c42fb400fbfa1d7bdb4840504/f003ef0b836ae4d5-f9/s100x200/c18f3bd768c583102ca051fad77c418139b71153.gifv)
